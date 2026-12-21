@@ -1,0 +1,13 @@
+{
+ "product": "dipro-parking",
+ "kind": "codigo",
+ "version": "1.0.4.1",
+ "motor": "2cc75244de6d560f",
+ "security": false,
+ "notes": "Painel com várias câmeras: com 2 ou mais câmeras na entrada ou na saída, cada uma aparece empilhada com a sua foto e a sua cancela",
+ "date": "2026-12-21T16:07:22",
+ "file": "pacotes/codigo-DIPRO-Parking-1.0.4.1.zip",
+ "size": 1259345,
+ "sha256": "5f35d37ec6b0f49144009cc3a3b451f28df915ca5a0da3a2ae899143954da278",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.4.1.zip"
+}
