@@ -1,12 +1,12 @@
 {
  "product": "dipro-parking",
  "kind": "setup",
- "version": "1.0.3",
+ "version": "1.0.4",
  "security": false,
- "notes": "Painel mais rápido e leve com histórico grande e milhares de placas no pátio",
- "date": "2026-12-21T08:25:40",
- "file": "pacotes/Setup-DIPRO-Parking-1.0.3.exe",
- "size": 53159228,
- "sha256": "c3b6fb38ed74527b314b76247a04a6cb47e1dc4be00cf9862e6173f42d567f34",
- "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/Setup-DIPRO-Parking-1.0.3.exe"
+ "notes": "Licença mais protegida contra burla e novo formato de atualização (as próximas chegam só com o código alterado)",
+ "date": "2026-12-21T13:16:01",
+ "file": "pacotes/Setup-DIPRO-Parking-1.0.4.exe",
+ "size": 53413364,
+ "sha256": "02800f1ab9f89d78f5e6cf6886d1e881a982151155ba7963878620624dcb5667",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/Setup-DIPRO-Parking-1.0.4.exe"
 }
