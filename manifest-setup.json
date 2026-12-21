@@ -1,12 +1,12 @@
 {
  "product": "dipro-parking",
  "kind": "setup",
- "version": "1.0.1",
+ "version": "1.0.3",
  "security": false,
- "notes": "Bandeja: Parar o serviço e sair / Fechar só o ícone",
- "date": "2026-12-15T15:10:20",
- "file": "pacotes/Setup-DIPRO-Parking-1.0.1.exe",
- "size": 53137837,
- "sha256": "929ddf127b2d6b0c7252424548b353157acd1d670d13e359672d7253a9609d64",
- "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/Setup-DIPRO-Parking-1.0.1.exe"
+ "notes": "Painel mais rápido e leve com histórico grande e milhares de placas no pátio",
+ "date": "2026-12-21T08:25:40",
+ "file": "pacotes/Setup-DIPRO-Parking-1.0.3.exe",
+ "size": 53159228,
+ "sha256": "c3b6fb38ed74527b314b76247a04a6cb47e1dc4be00cf9862e6173f42d567f34",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/Setup-DIPRO-Parking-1.0.3.exe"
 }
