@@ -1,13 +1,13 @@
 {
  "product": "dipro-parking",
  "kind": "codigo",
- "version": "1.0.4.2",
+ "version": "1.0.4.3",
  "motor": "2cc75244de6d560f",
  "security": false,
- "notes": "Acesso seguro por HTTPS: reconhece sozinho o domínio apontado para o servidor",
- "date": "2026-12-22T17:10:30",
- "file": "pacotes/codigo-DIPRO-Parking-1.0.4.2.zip",
- "size": 1434622,
- "sha256": "f41588a43efedc789da014aedaf8776d5e7d842c8650eddf6a960f6b7e422c8b",
- "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.4.2.zip"
+ "notes": "Configurações mais simples: sai a seção Acesso seguro (HTTPS)",
+ "date": "2026-12-23T14:34:07",
+ "file": "pacotes/codigo-DIPRO-Parking-1.0.4.3.zip",
+ "size": 1311664,
+ "sha256": "224de6f4c5adeb92b009efad4f52eed95860cab109a27606bb3697d90fc47584",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.4.3.zip"
 }
