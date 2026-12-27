@@ -1,12 +1,12 @@
 {
  "product": "dipro-parking",
  "kind": "setup",
- "version": "1.0.4",
+ "version": "1.0.5",
  "security": false,
- "notes": "Licença mais protegida contra burla e novo formato de atualização (as próximas chegam só com o código alterado)",
- "date": "2026-12-21T13:16:01",
- "file": "pacotes/Setup-DIPRO-Parking-1.0.4.exe",
- "size": 53413364,
- "sha256": "02800f1ab9f89d78f5e6cf6886d1e881a982151155ba7963878620624dcb5667",
- "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/Setup-DIPRO-Parking-1.0.4.exe"
+ "notes": "Depois de atualizar, todos precisam entrar de novo uma vez.\nCâmera que envia a leitura por outro IP (VPN, roteador ou DDNS) precisa receber o novo Endereço de envio, que aparece em Dispositivos. As câmeras com conexão direta não mudam.\nLeituras de placa são aceitas só das câmeras cadastradas.\nDepois de 5 senhas erradas, é preciso esperar para tentar de novo. Senhas novas têm pelo menos 8 caracteres.\nTrocar a senha ou sair encerra os acessos abertos.\nCriar usuários e mudar funções pedem a senha do administrador. O último administrador não pode deixar de ser administrador.\nBackups novos protegem as senhas das câmeras. Crie um backup novo e apague os antigos. Se recuperar o backup em outro PC, digite de novo as senhas das câmeras.\nCom o carro no pátio, só o administrador cobra por uma hora de entrada diferente da registrada pela câmera. Placa permanente e simulação de leitura também são só do administrador.\nO histórico mostra quem acionou a cancela.\nO operador vê só parte do CPF dos clientes, e o usuário de demonstração não vê os dados deles.\nNova opção em Configurações para apagar as fotos antigas depois de um prazo. O padrão é nunca apagar.\nLimite de tamanho nos envios e proteção do espaço livre no disco.\nMais proteção no navegador e bibliotecas internas atualizadas.\nNovo link com as notas da atualização, ao lado da versão.",
+ "date": "2026-12-27T14:51:27",
+ "file": "pacotes/Setup-DIPRO-Parking-1.0.5.exe",
+ "size": 53603878,
+ "sha256": "016f7b014d371f36d5e599e2e4ca1e75d5370ba04b80099f1b9776dc558802e4",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/Setup-DIPRO-Parking-1.0.5.exe"
 }
