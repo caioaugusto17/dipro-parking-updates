@@ -1,13 +1,13 @@
 {
  "product": "dipro-parking",
  "kind": "codigo",
- "version": "1.0.5.1",
+ "version": "1.0.5.2",
  "motor": "00c7948651cfbd03",
  "security": false,
- "notes": "Excluir uma modalidade de cobrança agora remove de verdade. Os pagamentos já registrados continuam nos relatórios.\nTodas as modalidades, inclusive as que vêm com o sistema, podem ser desativadas ou excluídas.\nA cobrança por fração saiu: o rotativo é sempre por hora iniciada. Se você cobrava por fração, confira o valor da hora na Tabela de preços.",
- "date": "2026-12-27T16:10:20",
- "file": "pacotes/codigo-DIPRO-Parking-1.0.5.1.zip",
- "size": 1467766,
- "sha256": "5caa7f670247d6d5204d6e2393f6502ed0534eecbffe9b9ce8b31614eef6556d",
- "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.5.1.zip"
+ "notes": "Todos os pacotes agora se repetem: 4 dias e 2 horas no Pernoite são 4 pernoites mais 2 horas. Vale também para os pacotes criados depois.\nAs horas que sobram nunca custam mais do que outro pacote: quando chegam a esse valor, conta mais um pacote.\nO valor final da cobrança pode ser alterado antes de registrar o pagamento, pelo administrador e pelo operador.\nO relatório financeiro mostra os valores alterados: o calculado, o cobrado, a diferença e quem alterou.",
+ "date": "2026-12-27T16:39:17",
+ "file": "pacotes/codigo-DIPRO-Parking-1.0.5.2.zip",
+ "size": 1477279,
+ "sha256": "f56b9df4d73e7cc8d2d93f727369b1da7dfdf29d4604704827c601cdd0a7cc2f",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.5.2.zip"
 }
