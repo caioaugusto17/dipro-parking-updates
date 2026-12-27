@@ -1,13 +1,13 @@
 {
  "product": "dipro-parking",
  "kind": "codigo",
- "version": "1.0.4.3",
- "motor": "2cc75244de6d560f",
+ "version": "1.0.5.1",
+ "motor": "00c7948651cfbd03",
  "security": false,
- "notes": "Configurações mais simples: sai a seção Acesso seguro (HTTPS)",
- "date": "2026-12-23T14:34:07",
- "file": "pacotes/codigo-DIPRO-Parking-1.0.4.3.zip",
- "size": 1311664,
- "sha256": "224de6f4c5adeb92b009efad4f52eed95860cab109a27606bb3697d90fc47584",
- "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.4.3.zip"
+ "notes": "Excluir uma modalidade de cobrança agora remove de verdade. Os pagamentos já registrados continuam nos relatórios.\nTodas as modalidades, inclusive as que vêm com o sistema, podem ser desativadas ou excluídas.\nA cobrança por fração saiu: o rotativo é sempre por hora iniciada. Se você cobrava por fração, confira o valor da hora na Tabela de preços.",
+ "date": "2026-12-27T16:10:20",
+ "file": "pacotes/codigo-DIPRO-Parking-1.0.5.1.zip",
+ "size": 1467766,
+ "sha256": "5caa7f670247d6d5204d6e2393f6502ed0534eecbffe9b9ce8b31614eef6556d",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.5.1.zip"
 }
