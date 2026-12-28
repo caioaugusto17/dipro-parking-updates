@@ -1,13 +1,13 @@
 {
  "product": "dipro-parking",
  "kind": "codigo",
- "version": "1.0.5.2",
+ "version": "1.0.5.4",
  "motor": "00c7948651cfbd03",
  "security": false,
- "notes": "Todos os pacotes agora se repetem: 4 dias e 2 horas no Pernoite são 4 pernoites mais 2 horas. Vale também para os pacotes criados depois.\nAs horas que sobram nunca custam mais do que outro pacote: quando chegam a esse valor, conta mais um pacote.\nO valor final da cobrança pode ser alterado antes de registrar o pagamento, pelo administrador e pelo operador.\nO relatório financeiro mostra os valores alterados: o calculado, o cobrado, a diferença e quem alterou.",
- "date": "2026-12-27T16:39:17",
- "file": "pacotes/codigo-DIPRO-Parking-1.0.5.2.zip",
- "size": 1477279,
- "sha256": "f56b9df4d73e7cc8d2d93f727369b1da7dfdf29d4604704827c601cdd0a7cc2f",
- "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.5.2.zip"
+ "notes": "Mais proteção no login, no limite de tentativas de senha e na conferência das câmeras.",
+ "date": "2026-12-28T08:36:34",
+ "file": "pacotes/codigo-DIPRO-Parking-1.0.5.4.zip",
+ "size": 1479046,
+ "sha256": "193e56b55739b296ef936525d00854b3072d8f521ab97f6cba9c4029bdd27885",
+ "url": "https://raw.githubusercontent.com/caioaugusto17/dipro-parking-updates/main/pacotes/codigo-DIPRO-Parking-1.0.5.4.zip"
 }
